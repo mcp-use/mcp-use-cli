@@ -1,10 +1,16 @@
 # @mcp-use/cli
 
+## 5.7.1-canary.2
+
+### Patch Changes
+
+- d011284: Follow MCP Tasks even with a manually declared Tasks capability. Cancel active work when a progress or input callback fails, and reject task lookups after server shutdown. Clarify the screenshot timeout and the lifetime of Inspector run history.
+
 ## 5.7.1-canary.1
 
 ### Patch Changes
 
-- 8b23228: Support experimental MCP Tasks. `callTool` now waits for a tool that answers with a task and returns its final result. Pass `onTask` to follow progress. The Inspector shows the status of a running task, and `mcp-use client tools call --timeout` limits the whole task.
+- 8b23228: Support experimental MCP Tasks. `callTool` now waits for a tool that answers with a task and returns its final result. Pass `onTask` to follow progress. The Inspector shows the status of a running task, and `mcp-use client <server> tools call <tool> --timeout <ms>` limits the whole task.
 
 ## 5.7.1-canary.0
 
